@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../Esp32-5Termo"
+		},
+		{
+			"name": "P1",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
